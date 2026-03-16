@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+	<color name="SunsetOrange">#FFFF7F50</color>
+	<color name="CyberPumpkin">#FFFF6600</color>
+	<color name="SoftApricot">#FFFFDAB9</color>
+	<color name="DeepAmber">#FFCC5500</color>
+	<color name="BurntOrange">#FFCC3700</color>
+	<color name="MangoZest">#FFFFC87C</color>
+	<color name="white">#FFFFFFFF</color>
+</resources>

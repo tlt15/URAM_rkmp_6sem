@@ -1,0 +1,1402 @@
+[
+  {
+    "id": 1,
+    "full_name": "user9/repo9",
+    "description": "A simple to-do list application with user authentication and real-time updates.",
+    "stargazers_count": 22554,
+    "language": "PHP"
+  },
+  {
+    "id": 2,
+    "full_name": "user10/repo10",
+    "description": "A machine learning library for natural language processing with pre-trained models.",
+    "stargazers_count": 3554,
+    "language": "C++"
+  },
+  {
+    "id": 3,
+    "full_name": "user3/repo3",
+    "description": "Cross-platform mobile app for tracking daily expenses with visual analytics.",
+    "stargazers_count": 30701,
+    "language": "Kotlin"
+  },
+  {
+    "id": 4,
+    "full_name": "user8/repo8",
+    "description": "High-performance web framework with built-in caching and routing.",
+    "stargazers_count": 18675,
+    "language": "Rust"
+  },
+  {
+    "id": 5,
+    "full_name": "user7/repo7",
+    "description": "A collection of algorithms and data structures implemented in multiple languages.",
+    "stargazers_count": 45419,
+    "language": "Kotlin"
+  },
+  {
+    "id": 6,
+    "full_name": "user4/repo4",
+    "description": "Developer tool for automating code formatting and linting across projects.",
+    "stargazers_count": 43910,
+    "language": "TypeScript"
+  },
+  {
+    "id": 7,
+    "full_name": "user10/repo10",
+    "description": "A lightweight database ORM for Node.js with support for multiple databases.",
+    "stargazers_count": 44287,
+    "language": "Rust"
+  },
+  {
+    "id": 8,
+    "full_name": "user1/repo1",
+    "description": "E-commerce platform with shopping cart, payment integration, and inventory management.",
+    "stargazers_count": 10126,
+    "language": "PHP"
+  },
+  {
+    "id": 9,
+    "full_name": "user5/repo5",
+    "description": "Real-time chat application with end-to-end encryption and file sharing.",
+    "stargazers_count": 14646,
+    "language": "Python"
+  },
+  {
+    "id": 10,
+    "full_name": "user4/repo4",
+    "description": "A utility library for data validation and sanitization in web applications.",
+    "stargazers_count": 7855,
+    "language": "Kotlin"
+  },
+  {
+    "id": 11,
+    "full_name": "user4/repo4",
+    "description": "Interactive dashboard for visualizing server metrics and monitoring system health.",
+    "stargazers_count": 22823,
+    "language": "JavaScript"
+  },
+  {
+    "id": 12,
+    "full_name": "user6/repo6",
+    "description": "A game engine designed for 2D game development with physics simulation.",
+    "stargazers_count": 14689,
+    "language": "Rust"
+  },
+  {
+    "id": 13,
+    "full_name": "user5/repo5",
+    "description": "Command-line tool for managing Docker containers and orchestrating microservices.",
+    "stargazers_count": 6872,
+    "language": "JavaScript"
+  },
+  {
+    "id": 14,
+    "full_name": "user8/repo8",
+    "description": "Enterprise-grade content management system with version control and workflow.",
+    "stargazers_count": 27005,
+    "language": "Java"
+  },
+  {
+    "id": 15,
+    "full_name": "user8/repo8",
+    "description": "iOS app for fitness tracking with workout plans and progress monitoring.",
+    "stargazers_count": 44949,
+    "language": "Swift"
+  },
+  {
+    "id": 16,
+    "full_name": "user2/repo2",
+    "description": "A library for building reactive user interfaces with functional programming patterns.",
+    "stargazers_count": 21773,
+    "language": "Kotlin"
+  },
+  {
+    "id": 17,
+    "full_name": "user6/repo6",
+    "description": "Web scraping framework with built-in support for dynamic content and JavaScript rendering.",
+    "stargazers_count": 34003,
+    "language": "Python"
+  },
+  {
+    "id": 18,
+    "full_name": "user3/repo3",
+    "description": "A state management library for React applications with middleware support.",
+    "stargazers_count": 16498,
+    "language": "TypeScript"
+  },
+  {
+    "id": 19,
+    "full_name": "user9/repo9",
+    "description": "A password manager with secure storage and browser extension integration.",
+    "stargazers_count": 4420,
+    "language": "Rust"
+  },
+  {
+    "id": 20,
+    "full_name": "user5/repo5",
+    "description": "RESTful API framework with automatic documentation and request validation.",
+    "stargazers_count": 21054,
+    "language": "TypeScript"
+  },
+  {
+    "id": 21,
+    "full_name": "user10/repo10",
+    "description": "A microservices toolkit for building distributed systems with service discovery.",
+    "stargazers_count": 8159,
+    "language": "Go"
+  },
+  {
+    "id": 22,
+    "full_name": "user5/repo5",
+    "description": "Image recognition library using deep learning with pre-trained models for object detection.",
+    "stargazers_count": 28638,
+    "language": "C++"
+  },
+  {
+    "id": 23,
+    "full_name": "user5/repo5",
+    "description": "A lightweight HTTP client with retry logic and circuit breaker pattern.",
+    "stargazers_count": 18264,
+    "language": "C++"
+  },
+  {
+    "id": 24,
+    "full_name": "user3/repo3",
+    "description": "A static site generator with Markdown support and customizable themes.",
+    "stargazers_count": 47387,
+    "language": "Rust"
+  },
+  {
+    "id": 25,
+    "full_name": "user7/repo7",
+    "description": "A social media management tool for scheduling posts and analyzing engagement.",
+    "stargazers_count": 35665,
+    "language": "PHP"
+  },
+  {
+    "id": 26,
+    "full_name": "user2/repo2",
+    "description": "An Android library for handling permissions and device features with ease.",
+    "stargazers_count": 40585,
+    "language": "Kotlin"
+  },
+  {
+    "id": 27,
+    "full_name": "user2/repo2",
+    "description": "A PHP framework for building scalable web applications with MVC architecture.",
+    "stargazers_count": 44651,
+    "language": "PHP"
+  },
+  {
+    "id": 28,
+    "full_name": "user5/repo5",
+    "description": "A Java-based big data processing framework with stream and batch capabilities.",
+    "stargazers_count": 25583,
+    "language": "Java"
+  },
+  {
+    "id": 29,
+    "full_name": "user10/repo10",
+    "description": "A concurrent programming library with goroutine-like features for Go.",
+    "stargazers_count": 15680,
+    "language": "Go"
+  },
+  {
+    "id": 30,
+    "full_name": "user9/repo9",
+    "description": "A JavaScript animation library for creating smooth, performant web animations.",
+    "stargazers_count": 39173,
+    "language": "JavaScript"
+  },
+  {
+    "id": 31,
+    "full_name": "user4/repo4",
+    "description": "A C++ networking library for building high-performance TCP/UDP servers.",
+    "stargazers_count": 40532,
+    "language": "C++"
+  },
+  {
+    "id": 32,
+    "full_name": "user6/repo6",
+    "description": "A Kotlin DSL for building type-safe SQL queries with compile-time validation.",
+    "stargazers_count": 28256,
+    "language": "Kotlin"
+  },
+  {
+    "id": 33,
+    "full_name": "user7/repo7",
+    "description": "A Rust-based blockchain implementation with smart contract support.",
+    "stargazers_count": 39372,
+    "language": "Rust"
+  },
+  {
+    "id": 34,
+    "full_name": "user8/repo8",
+    "description": "A C++ game development framework with entity-component-system architecture.",
+    "stargazers_count": 19778,
+    "language": "C++"
+  },
+  {
+    "id": 35,
+    "full_name": "user5/repo5",
+    "description": "A Rust web server with async/await support and middleware ecosystem.",
+    "stargazers_count": 29119,
+    "language": "Rust"
+  },
+  {
+    "id": 36,
+    "full_name": "user8/repo8",
+    "description": "A TypeScript library for building CLI applications with command parsing and help generation.",
+    "stargazers_count": 38545,
+    "language": "TypeScript"
+  },
+  {
+    "id": 37,
+    "full_name": "user5/repo5",
+    "description": "A TypeScript utility for immutable data structures with persistent collections.",
+    "stargazers_count": 41256,
+    "language": "TypeScript"
+  },
+  {
+    "id": 38,
+    "full_name": "user3/repo3",
+    "description": "A Python data visualization library for creating interactive charts and graphs.",
+    "stargazers_count": 12611,
+    "language": "Python"
+  },
+  {
+    "id": 39,
+    "full_name": "user1/repo1",
+    "description": "A PHP debugging tool with profiler, logger, and interactive console.",
+    "stargazers_count": 6007,
+    "language": "PHP"
+  },
+  {
+    "id": 40,
+    "full_name": "user4/repo4",
+    "description": "A Python web framework for building APIs with automatic OpenAPI documentation.",
+    "stargazers_count": 42838,
+    "language": "Python"
+  },
+  {
+    "id": 41,
+    "full_name": "user6/repo6",
+    "description": "A Kotlin coroutine library for asynchronous programming with flow operators.",
+    "stargazers_count": 40118,
+    "language": "Kotlin"
+  },
+  {
+    "id": 42,
+    "full_name": "user2/repo2",
+    "description": "A PHP template engine with sandboxing and caching capabilities.",
+    "stargazers_count": 31702,
+    "language": "PHP"
+  },
+  {
+    "id": 43,
+    "full_name": "user10/repo10",
+    "description": "A TypeScript GraphQL toolkit with schema stitching and real-time subscriptions.",
+    "stargazers_count": 33603,
+    "language": "TypeScript"
+  },
+  {
+    "id": 44,
+    "full_name": "user8/repo8",
+    "description": "A Go microservice for handling distributed task queues and scheduled jobs.",
+    "stargazers_count": 24753,
+    "language": "Go"
+  },
+  {
+    "id": 45,
+    "full_name": "user2/repo2",
+    "description": "A SwiftUI component library with pre-built UI elements and animations.",
+    "stargazers_count": 36462,
+    "language": "Swift"
+  },
+  {
+    "id": 46,
+    "full_name": "user5/repo5",
+    "description": "A Kotlin Multiplatform library for sharing code between Android and iOS.",
+    "stargazers_count": 5982,
+    "language": "Kotlin"
+  },
+  {
+    "id": 47,
+    "full_name": "user1/repo1",
+    "description": "A PHP dependency injection container with autowiring and service providers.",
+    "stargazers_count": 8808,
+    "language": "PHP"
+  },
+  {
+    "id": 48,
+    "full_name": "user4/repo4",
+    "description": "A PHP testing framework with mocking, assertion, and code coverage features.",
+    "stargazers_count": 31467,
+    "language": "PHP"
+  },
+  {
+    "id": 49,
+    "full_name": "user9/repo9",
+    "description": "A JavaScript module bundler with tree-shaking and hot module replacement.",
+    "stargazers_count": 41350,
+    "language": "JavaScript"
+  },
+  {
+    "id": 50,
+    "full_name": "user10/repo10",
+    "description": "A Swift package for handling background tasks and notifications on iOS.",
+    "stargazers_count": 33019,
+    "language": "Swift"
+  },
+  {
+    "id": 51,
+    "full_name": "user1/repo1",
+    "description": "A Go web framework with built-in middleware for logging, recovery, and CORS.",
+    "stargazers_count": 10612,
+    "language": "Go"
+  },
+  {
+    "id": 52,
+    "full_name": "user9/repo9",
+    "description": "A Rust library for parsing and generating JSON with schema validation.",
+    "stargazers_count": 7515,
+    "language": "Rust"
+  },
+  {
+    "id": 53,
+    "full_name": "user5/repo5",
+    "description": "A C++ machine learning framework for training and deploying neural networks.",
+    "stargazers_count": 40753,
+    "language": "C++"
+  },
+  {
+    "id": 54,
+    "full_name": "user4/repo4",
+    "description": "A C++ utility library for string manipulation and file system operations.",
+    "stargazers_count": 23838,
+    "language": "C++"
+  },
+  {
+    "id": 55,
+    "full_name": "user10/repo10",
+    "description": "A JavaScript testing utility for React components with snapshot testing.",
+    "stargazers_count": 46814,
+    "language": "JavaScript"
+  },
+  {
+    "id": 56,
+    "full_name": "user9/repo9",
+    "description": "A Python async framework for building real-time applications with WebSocket.",
+    "stargazers_count": 40010,
+    "language": "Python"
+  },
+  {
+    "id": 57,
+    "full_name": "user4/repo4",
+    "description": "A TypeScript Node.js framework for building GraphQL APIs with code-first approach.",
+    "stargazers_count": 25169,
+    "language": "TypeScript"
+  },
+  {
+    "id": 58,
+    "full_name": "user2/repo2",
+    "description": "A Java library for functional programming with monads and pattern matching.",
+    "stargazers_count": 13431,
+    "language": "Java"
+  },
+  {
+    "id": 59,
+    "full_name": "user10/repo10",
+    "description": "A Python package for scientific computing with NumPy-like interface.",
+    "stargazers_count": 14423,
+    "language": "Python"
+  },
+  {
+    "id": 60,
+    "full_name": "user8/repo8",
+    "description": "A C++ audio processing library for building synthesizers and effects.",
+    "stargazers_count": 4673,
+    "language": "C++"
+  },
+  {
+    "id": 61,
+    "full_name": "user2/repo2",
+    "description": "A Rust terminal emulator with GPU acceleration and customization options.",
+    "stargazers_count": 31473,
+    "language": "Rust"
+  },
+  {
+    "id": 62,
+    "full_name": "user4/repo4",
+    "description": "A C++ cryptography library with implementations of modern encryption algorithms.",
+    "stargazers_count": 8306,
+    "language": "C++"
+  },
+  {
+    "id": 63,
+    "full_name": "user1/repo1",
+    "description": "A Swift library for building Augmented Reality experiences with ARKit.",
+    "stargazers_count": 23498,
+    "language": "Swift"
+  },
+  {
+    "id": 64,
+    "full_name": "user7/repo7",
+    "description": "A TypeScript framework for building serverless applications on AWS Lambda.",
+    "stargazers_count": 13622,
+    "language": "TypeScript"
+  },
+  {
+    "id": 65,
+    "full_name": "user1/repo1",
+    "description": "A PHP CMS for building corporate websites with drag-and-drop page builder.",
+    "stargazers_count": 22700,
+    "language": "PHP"
+  },
+  {
+    "id": 66,
+    "full_name": "user6/repo6",
+    "description": "A Java Spring Boot starter for building microservices with service discovery.",
+    "stargazers_count": 11235,
+    "language": "Java"
+  },
+  {
+    "id": 67,
+    "full_name": "user3/repo3",
+    "description": "A PHP router with middleware support and PSR-7 compatibility.",
+    "stargazers_count": 13617,
+    "language": "PHP"
+  },
+  {
+    "id": 68,
+    "full_name": "user9/repo9",
+    "description": "A PHP ORM with ActiveRecord pattern and query builder interface.",
+    "stargazers_count": 15001,
+    "language": "PHP"
+  },
+  {
+    "id": 69,
+    "full_name": "user3/repo3",
+    "description": "A C++ library for 3D graphics programming with OpenGL and Vulkan backends.",
+    "stargazers_count": 6928,
+    "language": "C++"
+  },
+  {
+    "id": 70,
+    "full_name": "user2/repo2",
+    "description": "A C++ unit testing framework with mocking and assertion macros.",
+    "stargazers_count": 23503,
+    "language": "C++"
+  },
+  {
+    "id": 71,
+    "full_name": "user6/repo6",
+    "description": "A Rust package manager and build tool with dependency resolution.",
+    "stargazers_count": 10803,
+    "language": "Rust"
+  },
+  {
+    "id": 72,
+    "full_name": "user10/repo10",
+    "description": "A Kotlin library for Android architecture components with ViewModel and LiveData.",
+    "stargazers_count": 36861,
+    "language": "Kotlin"
+  },
+  {
+    "id": 73,
+    "full_name": "user2/repo2",
+    "description": "A Rust web framework with compile-time checked routes and middleware.",
+    "stargazers_count": 22823,
+    "language": "Rust"
+  },
+  {
+    "id": 74,
+    "full_name": "user8/repo8",
+    "description": "A SwiftUI animation library for creating custom transitions and effects.",
+    "stargazers_count": 24775,
+    "language": "Swift"
+  },
+  {
+    "id": 75,
+    "full_name": "user4/repo4",
+    "description": "A TypeScript library for state management with immer-inspired immutability.",
+    "stargazers_count": 48343,
+    "language": "TypeScript"
+  },
+  {
+    "id": 76,
+    "full_name": "user5/repo5",
+    "description": "A TypeScript validation library with Zod-like schema definition.",
+    "stargazers_count": 30453,
+    "language": "TypeScript"
+  },
+  {
+    "id": 77,
+    "full_name": "user5/repo5",
+    "description": "A Python library for web automation and browser testing with Playwright.",
+    "stargazers_count": 1113,
+    "language": "Python"
+  },
+  {
+    "id": 78,
+    "full_name": "user1/repo1",
+    "description": "A C++ JSON library with modern C++ features and STL compatibility.",
+    "stargazers_count": 34493,
+    "language": "C++"
+  },
+  {
+    "id": 79,
+    "full_name": "user3/repo3",
+    "description": "A PHP queue library with support for multiple drivers like Redis and Database.",
+    "stargazers_count": 42600,
+    "language": "PHP"
+  },
+  {
+    "id": 80,
+    "full_name": "user7/repo7",
+    "description": "A TypeScript HTTP client with interceptors and retry functionality.",
+    "stargazers_count": 21956,
+    "language": "TypeScript"
+  },
+  {
+    "id": 81,
+    "full_name": "user4/repo4",
+    "description": "A Kotlin logging library with structured logging and SLF4J binding.",
+    "stargazers_count": 24377,
+    "language": "Kotlin"
+  },
+  {
+    "id": 82,
+    "full_name": "user6/repo6",
+    "description": "A Swift networking library with async/await support and Combine integration.",
+    "stargazers_count": 28890,
+    "language": "Swift"
+  },
+  {
+    "id": 83,
+    "full_name": "user5/repo5",
+    "description": "A C++ logging library with asynchronous logging and multiple sinks.",
+    "stargazers_count": 27859,
+    "language": "C++"
+  },
+  {
+    "id": 84,
+    "full_name": "user6/repo6",
+    "description": "A Go library for building CLI applications with Cobra-like command structure.",
+    "stargazers_count": 17972,
+    "language": "Go"
+  },
+  {
+    "id": 85,
+    "full_name": "user10/repo10",
+    "description": "A TypeScript React component library with dark mode and accessibility support.",
+    "stargazers_count": 8034,
+    "language": "TypeScript"
+  },
+  {
+    "id": 86,
+    "full_name": "user9/repo9",
+    "description": "A Python framework for building data pipelines with ETL capabilities.",
+    "stargazers_count": 36222,
+    "language": "Python"
+  },
+  {
+    "id": 87,
+    "full_name": "user10/repo10",
+    "description": "A TypeScript library for date manipulation with timezone support.",
+    "stargazers_count": 31149,
+    "language": "TypeScript"
+  },
+  {
+    "id": 88,
+    "full_name": "user3/repo3",
+    "description": "A JavaScript framework for building desktop applications with Electron.",
+    "stargazers_count": 27233,
+    "language": "JavaScript"
+  },
+  {
+    "id": 89,
+    "full_name": "user3/repo3",
+    "description": "A JavaScript game engine for building browser-based 2D games.",
+    "stargazers_count": 48347,
+    "language": "JavaScript"
+  },
+  {
+    "id": 90,
+    "full_name": "user8/repo8",
+    "description": "A Kotlin library for working with coroutines and reactive streams.",
+    "stargazers_count": 16721,
+    "language": "Kotlin"
+  },
+  {
+    "id": 91,
+    "full_name": "user2/repo2",
+    "description": "A Go web framework with built-in support for WebSockets and server-sent events.",
+    "stargazers_count": 20832,
+    "language": "Go"
+  },
+  {
+    "id": 92,
+    "full_name": "user8/repo8",
+    "description": "A Go configuration library supporting multiple formats like JSON, YAML, and TOML.",
+    "stargazers_count": 14645,
+    "language": "Go"
+  },
+  {
+    "id": 93,
+    "full_name": "user1/repo1",
+    "description": "A JavaScript library for building user interfaces with virtual DOM.",
+    "stargazers_count": 16887,
+    "language": "JavaScript"
+  },
+  {
+    "id": 94,
+    "full_name": "user4/repo4",
+    "description": "A Rust CLI tool for managing dotfiles and system configuration.",
+    "stargazers_count": 38214,
+    "language": "Rust"
+  },
+  {
+    "id": 95,
+    "full_name": "user9/repo9",
+    "description": "A C++ machine learning library for reinforcement learning algorithms.",
+    "stargazers_count": 13758,
+    "language": "C++"
+  },
+  {
+    "id": 96,
+    "full_name": "user2/repo2",
+    "description": "A Python web scraping framework with support for JavaScript rendering.",
+    "stargazers_count": 26505,
+    "language": "Python"
+  },
+  {
+    "id": 97,
+    "full_name": "user3/repo3",
+    "description": "A Python toolkit for natural language processing with transformer models.",
+    "stargazers_count": 43601,
+    "language": "Python"
+  },
+  {
+    "id": 98,
+    "full_name": "user6/repo6",
+    "description": "A Rust terminal UI library for building interactive TUI applications.",
+    "stargazers_count": 12018,
+    "language": "Rust"
+  },
+  {
+    "id": 99,
+    "full_name": "user4/repo4",
+    "description": "A Python library for computer vision with OpenCV bindings and utilities.",
+    "stargazers_count": 28722,
+    "language": "Python"
+  },
+  {
+    "id": 100,
+    "full_name": "user1/repo1",
+    "description": "A Rust library for parsing command-line arguments with derive macros.",
+    "stargazers_count": 10235,
+    "language": "Rust"
+  },
+  {
+    "id": 101,
+    "full_name": "user1/repo1",
+    "description": "A Java library for working with Excel files with streaming support.",
+    "stargazers_count": 14564,
+    "language": "Java"
+  },
+  {
+    "id": 102,
+    "full_name": "user8/repo8",
+    "description": "A Go API client for Kubernetes with informers and workqueues.",
+    "stargazers_count": 20643,
+    "language": "Go"
+  },
+  {
+    "id": 103,
+    "full_name": "user7/repo7",
+    "description": "A Kotlin Multiplatform library for networking with Ktor engine.",
+    "stargazers_count": 26650,
+    "language": "Kotlin"
+  },
+  {
+    "id": 104,
+    "full_name": "user8/repo8",
+    "description": "A Rust library for working with dates and times with timezone support.",
+    "stargazers_count": 12553,
+    "language": "Rust"
+  },
+  {
+    "id": 105,
+    "full_name": "user9/repo9",
+    "description": "A Swift library for handling background tasks and push notifications.",
+    "stargazers_count": 37936,
+    "language": "Swift"
+  },
+  {
+    "id": 106,
+    "full_name": "user8/repo8",
+    "description": "A Kotlin library for functional error handling with Either and Option types.",
+    "stargazers_count": 14731,
+    "language": "Kotlin"
+  },
+  {
+    "id": 107,
+    "full_name": "user9/repo9",
+    "description": "A Python library for building GraphQL APIs with Strawberry and Django integration.",
+    "stargazers_count": 16774,
+    "language": "Python"
+  },
+  {
+    "id": 108,
+    "full_name": "user2/repo2",
+    "description": "A C++ library for HTTP/2 server implementation with SSL support.",
+    "stargazers_count": 11883,
+    "language": "C++"
+  },
+  {
+    "id": 109,
+    "full_name": "user2/repo2",
+    "description": "A C++ library for working with protobuf and gRPC services.",
+    "stargazers_count": 5521,
+    "language": "C++"
+  },
+  {
+    "id": 110,
+    "full_name": "user9/repo9",
+    "description": "A C++ header-only library for compile-time string manipulation.",
+    "stargazers_count": 4356,
+    "language": "C++"
+  },
+  {
+    "id": 111,
+    "full_name": "user3/repo3",
+    "description": "A C++ library for parsing and generating YAML files with STL compatibility.",
+    "stargazers_count": 29316,
+    "language": "C++"
+  },
+  {
+    "id": 112,
+    "full_name": "user4/repo4",
+    "description": "A Java library for reactive programming with Project Reactor.",
+    "stargazers_count": 3130,
+    "language": "Java"
+  },
+  {
+    "id": 113,
+    "full_name": "user8/repo8",
+    "description": "A PHP framework for building RESTful APIs with JWT authentication.",
+    "stargazers_count": 49279,
+    "language": "PHP"
+  },
+  {
+    "id": 114,
+    "full_name": "user5/repo5",
+    "description": "A Python library for building Telegram bots with webhook support.",
+    "stargazers_count": 12769,
+    "language": "Python"
+  },
+  {
+    "id": 115,
+    "full_name": "user5/repo5",
+    "description": "A Swift library for parsing and generating RSS and Atom feeds.",
+    "stargazers_count": 285,
+    "language": "Swift"
+  },
+  {
+    "id": 116,
+    "full_name": "user2/repo2",
+    "description": "A TypeScript library for building CLI tools with command composition.",
+    "stargazers_count": 6415,
+    "language": "TypeScript"
+  },
+  {
+    "id": 117,
+    "full_name": "user6/repo6",
+    "description": "A TypeScript library for working with Excel files in Node.js.",
+    "stargazers_count": 30654,
+    "language": "TypeScript"
+  },
+  {
+    "id": 118,
+    "full_name": "user6/repo6",
+    "description": "A Rust library for building WebAssembly applications with WASI support.",
+    "stargazers_count": 33352,
+    "language": "Rust"
+  },
+  {
+    "id": 119,
+    "full_name": "user10/repo10",
+    "description": "A Go library for building distributed tracing systems with OpenTelemetry.",
+    "stargazers_count": 26497,
+    "language": "Go"
+  },
+  {
+    "id": 120,
+    "full_name": "user6/repo6",
+    "description": "A C++ library for memory-mapped files and shared memory IPC.",
+    "stargazers_count": 41959,
+    "language": "C++"
+  },
+  {
+    "id": 121,
+    "full_name": "user4/repo4",
+    "description": "A Java library for caching with multiple backend support like Redis and Ehcache.",
+    "stargazers_count": 41917,
+    "language": "Java"
+  },
+  {
+    "id": 122,
+    "full_name": "user4/repo4",
+    "description": "A C++ library for computer vision with optimized image processing algorithms.",
+    "stargazers_count": 39235,
+    "language": "C++"
+  },
+  {
+    "id": 123,
+    "full_name": "user9/repo9",
+    "description": "A Java library for working with PDF files with text extraction capabilities.",
+    "stargazers_count": 2589,
+    "language": "Java"
+  },
+  {
+    "id": 124,
+    "full_name": "user4/repo4",
+    "description": "A JavaScript library for building interactive maps with Leaflet integration.",
+    "stargazers_count": 35089,
+    "language": "JavaScript"
+  },
+  {
+    "id": 125,
+    "full_name": "user5/repo5",
+    "description": "A PHP library for payment gateway integration with multiple providers.",
+    "stargazers_count": 49187,
+    "language": "PHP"
+  },
+  {
+    "id": 126,
+    "full_name": "user10/repo10",
+    "description": "A PHP library for WebSocket server implementation with event loops.",
+    "stargazers_count": 18756,
+    "language": "PHP"
+  },
+  {
+    "id": 127,
+    "full_name": "user5/repo5",
+    "description": "A C++ library for real-time audio processing with VST plugin support.",
+    "stargazers_count": 28708,
+    "language": "C++"
+  },
+  {
+    "id": 128,
+    "full_name": "user7/repo7",
+    "description": "A Java library for working with CSV files with streaming parser.",
+    "stargazers_count": 39160,
+    "language": "Java"
+  },
+  {
+    "id": 129,
+    "full_name": "user3/repo3",
+    "description": "A Go library for building reverse proxies with load balancing capabilities.",
+    "stargazers_count": 26372,
+    "language": "Go"
+  },
+  {
+    "id": 130,
+    "full_name": "user6/repo6",
+    "description": "A Go library for building rate limiters with token bucket algorithm.",
+    "stargazers_count": 7464,
+    "language": "Go"
+  },
+  {
+    "id": 131,
+    "full_name": "user6/repo6",
+    "description": "A Python library for time series analysis with ARIMA and Prophet models.",
+    "stargazers_count": 32769,
+    "language": "Python"
+  },
+  {
+    "id": 132,
+    "full_name": "user1/repo1",
+    "description": "A TypeScript library for building form validations with Zod integration.",
+    "stargazers_count": 4883,
+    "language": "TypeScript"
+  },
+  {
+    "id": 133,
+    "full_name": "user4/repo4",
+    "description": "A Rust library for building parsers with combinators and error recovery.",
+    "stargazers_count": 26248,
+    "language": "Rust"
+  },
+  {
+    "id": 134,
+    "full_name": "user10/repo10",
+    "description": "A Go library for building feature flags with distributed coordination.",
+    "stargazers_count": 39902,
+    "language": "Go"
+  },
+  {
+    "id": 135,
+    "full_name": "user9/repo9",
+    "description": "A Kotlin library for building Android apps with Jetpack Compose.",
+    "stargazers_count": 42436,
+    "language": "Kotlin"
+  },
+  {
+    "id": 136,
+    "full_name": "user2/repo2",
+    "description": "A Swift library for building iOS apps with SwiftUI and Combine.",
+    "stargazers_count": 18205,
+    "language": "Swift"
+  },
+  {
+    "id": 137,
+    "full_name": "user7/repo7",
+    "description": "A Kotlin library for building Android UI tests with Espresso extensions.",
+    "stargazers_count": 37463,
+    "language": "Kotlin"
+  },
+  {
+    "id": 138,
+    "full_name": "user1/repo1",
+    "description": "A PHP library for working with RabbitMQ with AMQP protocol support.",
+    "stargazers_count": 29960,
+    "language": "PHP"
+  },
+  {
+    "id": 139,
+    "full_name": "user3/repo3",
+    "description": "A Java library for building desktop applications with JavaFX.",
+    "stargazers_count": 47591,
+    "language": "Java"
+  },
+  {
+    "id": 140,
+    "full_name": "user10/repo10",
+    "description": "A Rust library for building TCP servers with Tokio async runtime.",
+    "stargazers_count": 10194,
+    "language": "Rust"
+  },
+  {
+    "id": 141,
+    "full_name": "user8/repo8",
+    "description": "A Go library for building file synchronization tools with rsync algorithm.",
+    "stargazers_count": 39222,
+    "language": "Go"
+  },
+  {
+    "id": 142,
+    "full_name": "user2/repo2",
+    "description": "A Rust library for building static site generators with Markdown parsing.",
+    "stargazers_count": 1038,
+    "language": "Rust"
+  },
+  {
+    "id": 143,
+    "full_name": "user8/repo8",
+    "description": "A Go library for building OAuth2 servers with multiple grant types.",
+    "stargazers_count": 23292,
+    "language": "Go"
+  },
+  {
+    "id": 144,
+    "full_name": "user9/repo9",
+    "description": "A C++ library for building GUI applications with Qt framework bindings.",
+    "stargazers_count": 45940,
+    "language": "C++"
+  },
+  {
+    "id": 145,
+    "full_name": "user5/repo5",
+    "description": "A JavaScript library for building data grids with virtual scrolling.",
+    "stargazers_count": 21224,
+    "language": "JavaScript"
+  },
+  {
+    "id": 146,
+    "full_name": "user6/repo6",
+    "description": "A Kotlin library for building backend services with Ktor framework.",
+    "stargazers_count": 28233,
+    "language": "Kotlin"
+  },
+  {
+    "id": 147,
+    "full_name": "user9/repo9",
+    "description": "A PHP library for building e-commerce platforms with payment integration.",
+    "stargazers_count": 42622,
+    "language": "PHP"
+  },
+  {
+    "id": 148,
+    "full_name": "user8/repo8",
+    "description": "A PHP library for building CMS with block editor and plugin system.",
+    "stargazers_count": 17140,
+    "language": "PHP"
+  },
+  {
+    "id": 149,
+    "full_name": "user1/repo1",
+    "description": "A C++ library for building game engines with ECS architecture.",
+    "stargazers_count": 19592,
+    "language": "C++"
+  },
+  {
+    "id": 150,
+    "full_name": "user5/repo5",
+    "description": "A Java library for building microservices with Spring Cloud.",
+    "stargazers_count": 490,
+    "language": "Java"
+  },
+  {
+    "id": 151,
+    "full_name": "user2/repo2",
+    "description": "A Kotlin library for building Android apps with MVVM architecture.",
+    "stargazers_count": 17742,
+    "language": "Kotlin"
+  },
+  {
+    "id": 152,
+    "full_name": "user5/repo5",
+    "description": "A Kotlin library for building backend services with Spring Boot.",
+    "stargazers_count": 10700,
+    "language": "Kotlin"
+  },
+  {
+    "id": 153,
+    "full_name": "user7/repo7",
+    "description": "A C++ library for building distributed systems with actor model.",
+    "stargazers_count": 19717,
+    "language": "C++"
+  },
+  {
+    "id": 154,
+    "full_name": "user9/repo9",
+    "description": "A Python library for building data visualization dashboards with Plotly.",
+    "stargazers_count": 32136,
+    "language": "Python"
+  },
+  {
+    "id": 155,
+    "full_name": "user10/repo10",
+    "description": "A Rust library for building operating systems with kernel development.",
+    "stargazers_count": 40878,
+    "language": "Rust"
+  },
+  {
+    "id": 156,
+    "full_name": "user6/repo6",
+    "description": "A Go library for building container runtimes with OCI specification.",
+    "stargazers_count": 22728,
+    "language": "Go"
+  },
+  {
+    "id": 157,
+    "full_name": "user10/repo10",
+    "description": "A Go library for building service mesh with sidecar proxy pattern.",
+    "stargazers_count": 43085,
+    "language": "Go"
+  },
+  {
+    "id": 158,
+    "full_name": "user5/repo5",
+    "description": "A JavaScript library for building real-time applications with Socket.io.",
+    "stargazers_count": 23531,
+    "language": "JavaScript"
+  },
+  {
+    "id": 159,
+    "full_name": "user3/repo3",
+    "description": "A PHP library for building blogging platforms with Markdown support.",
+    "stargazers_count": 7669,
+    "language": "PHP"
+  },
+  {
+    "id": 160,
+    "full_name": "user4/repo4",
+    "description": "A C++ library for building high-frequency trading systems with low latency.",
+    "stargazers_count": 43478,
+    "language": "C++"
+  },
+  {
+    "id": 161,
+    "full_name": "user2/repo2",
+    "description": "A TypeScript library for building web applications with React and Redux.",
+    "stargazers_count": 6485,
+    "language": "TypeScript"
+  },
+  {
+    "id": 162,
+    "full_name": "user7/repo7",
+    "description": "A Rust library for building web applications with WebAssembly.",
+    "stargazers_count": 15725,
+    "language": "Rust"
+  },
+  {
+    "id": 163,
+    "full_name": "user9/repo9",
+    "description": "A Kotlin library for building Android apps with Room database.",
+    "stargazers_count": 19265,
+    "language": "Kotlin"
+  },
+  {
+    "id": 164,
+    "full_name": "user3/repo3",
+    "description": "A Python library for building machine learning models with scikit-learn.",
+    "stargazers_count": 7604,
+    "language": "Python"
+  },
+  {
+    "id": 165,
+    "full_name": "user10/repo10",
+    "description": "A Python library for building web applications with Django REST framework.",
+    "stargazers_count": 455,
+    "language": "Python"
+  },
+  {
+    "id": 166,
+    "full_name": "user8/repo8",
+    "description": "A Java library for building Android apps with Retrofit and OkHttp.",
+    "stargazers_count": 46564,
+    "language": "Java"
+  },
+  {
+    "id": 167,
+    "full_name": "user2/repo2",
+    "description": "A Rust library for building blockchain applications with Substrate framework.",
+    "stargazers_count": 7416,
+    "language": "Rust"
+  },
+  {
+    "id": 168,
+    "full_name": "user10/repo10",
+    "description": "A Swift library for building iOS apps with Core Data and CloudKit.",
+    "stargazers_count": 1901,
+    "language": "Swift"
+  },
+  {
+    "id": 169,
+    "full_name": "user10/repo10",
+    "description": "A Python library for building data pipelines with Apache Airflow.",
+    "stargazers_count": 3556,
+    "language": "Python"
+  },
+  {
+    "id": 170,
+    "full_name": "user3/repo3",
+    "description": "A C++ library for building game engines with Unreal Engine integration.",
+    "stargazers_count": 24394,
+    "language": "C++"
+  },
+  {
+    "id": 171,
+    "full_name": "user3/repo3",
+    "description": "A Java library for building enterprise applications with Jakarta EE.",
+    "stargazers_count": 41981,
+    "language": "Java"
+  },
+  {
+    "id": 172,
+    "full_name": "user1/repo1",
+    "description": "A Python library for building web crawlers with Scrapy framework.",
+    "stargazers_count": 26784,
+    "language": "Python"
+  },
+  {
+    "id": 173,
+    "full_name": "user5/repo5",
+    "description": "A C++ library for building computer graphics applications with Vulkan.",
+    "stargazers_count": 33863,
+    "language": "C++"
+  },
+  {
+    "id": 174,
+    "full_name": "user1/repo1",
+    "description": "A Go library for building API gateways with Kong integration.",
+    "stargazers_count": 12208,
+    "language": "Go"
+  },
+  {
+    "id": 175,
+    "full_name": "user3/repo3",
+    "description": "A JavaScript library for building mobile apps with React Native.",
+    "stargazers_count": 35920,
+    "language": "JavaScript"
+  },
+  {
+    "id": 176,
+    "full_name": "user4/repo4",
+    "description": "A C++ library for building audio applications with JUCE framework.",
+    "stargazers_count": 5130,
+    "language": "C++"
+  },
+  {
+    "id": 177,
+    "full_name": "user5/repo5",
+    "description": "A TypeScript library for building Node.js applications with Express.",
+    "stargazers_count": 33406,
+    "language": "TypeScript"
+  },
+  {
+    "id": 178,
+    "full_name": "user1/repo1",
+    "description": "A JavaScript library for building web components with LitElement.",
+    "stargazers_count": 31775,
+    "language": "JavaScript"
+  },
+  {
+    "id": 179,
+    "full_name": "user2/repo2",
+    "description": "A Swift library for building macOS apps with AppKit and SwiftUI.",
+    "stargazers_count": 5554,
+    "language": "Swift"
+  },
+  {
+    "id": 180,
+    "full_name": "user3/repo3",
+    "description": "A Go library for building CI/CD pipelines with Tekton integration.",
+    "stargazers_count": 37732,
+    "language": "Go"
+  },
+  {
+    "id": 181,
+    "full_name": "user9/repo9",
+    "description": "A PHP library for building RESTful APIs with Laravel framework.",
+    "stargazers_count": 46123,
+    "language": "PHP"
+  },
+  {
+    "id": 182,
+    "full_name": "user4/repo4",
+    "description": "A C++ library for building embedded systems with Arduino framework.",
+    "stargazers_count": 10453,
+    "language": "C++"
+  },
+  {
+    "id": 183,
+    "full_name": "user9/repo9",
+    "description": "A TypeScript library for building Next.js applications with React.",
+    "stargazers_count": 626,
+    "language": "TypeScript"
+  },
+  {
+    "id": 184,
+    "full_name": "user6/repo6",
+    "description": "A C++ library for building robotics applications with ROS 2.",
+    "stargazers_count": 19354,
+    "language": "C++"
+  },
+  {
+    "id": 185,
+    "full_name": "user7/repo7",
+    "description": "A Rust library for building networking applications with Tokio.",
+    "stargazers_count": 39196,
+    "language": "Rust"
+  },
+  {
+    "id": 186,
+    "full_name": "user9/repo9",
+    "description": "A JavaScript library for building Vue.js applications with Pinia store.",
+    "stargazers_count": 23266,
+    "language": "JavaScript"
+  },
+  {
+    "id": 187,
+    "full_name": "user9/repo9",
+    "description": "A Java library for building Android apps with Dagger Hilt.",
+    "stargazers_count": 45716,
+    "language": "Java"
+  },
+  {
+    "id": 188,
+    "full_name": "user4/repo4",
+    "description": "A Kotlin library for building Android apps with Jetpack libraries.",
+    "stargazers_count": 29866,
+    "language": "Kotlin"
+  },
+  {
+    "id": 189,
+    "full_name": "user4/repo4",
+    "description": "A Python library for building web applications with Flask framework.",
+    "stargazers_count": 20197,
+    "language": "Python"
+  },
+  {
+    "id": 190,
+    "full_name": "user6/repo6",
+    "description": "A JavaScript library for building Angular applications with RxJS.",
+    "stargazers_count": 34927,
+    "language": "JavaScript"
+  },
+  {
+    "id": 191,
+    "full_name": "user5/repo5",
+    "description": "A C++ library for building database systems with SQL parsing.",
+    "stargazers_count": 45821,
+    "language": "C++"
+  },
+  {
+    "id": 192,
+    "full_name": "user4/repo4",
+    "description": "A TypeScript library for building Svelte applications with SvelteKit.",
+    "stargazers_count": 21877,
+    "language": "TypeScript"
+  },
+  {
+    "id": 193,
+    "full_name": "user10/repo10",
+    "description": "A Swift library for building watchOS apps with WatchKit and SwiftUI.",
+    "stargazers_count": 47622,
+    "language": "Swift"
+  },
+  {
+    "id": 194,
+    "full_name": "user8/repo8",
+    "description": "A Python library for building data science applications with Jupyter.",
+    "stargazers_count": 33487,
+    "language": "Python"
+  },
+  {
+    "id": 195,
+    "full_name": "user9/repo9",
+    "description": "A Python library for building financial applications with Pandas.",
+    "stargazers_count": 21608,
+    "language": "Python"
+  },
+  {
+    "id": 196,
+    "full_name": "user3/repo3",
+    "description": "A Go library for building cloud-native applications with Kubernetes.",
+    "stargazers_count": 2945,
+    "language": "Go"
+  },
+  {
+    "id": 197,
+    "full_name": "user6/repo6",
+    "description": "A C++ library for building scientific computing applications with Eigen.",
+    "stargazers_count": 37856,
+    "language": "C++"
+  },
+  {
+    "id": 198,
+    "full_name": "user1/repo1",
+    "description": "A JavaScript library for building three.js applications with WebGL.",
+    "stargazers_count": 23053,
+    "language": "JavaScript"
+  },
+  {
+    "id": 199,
+    "full_name": "user10/repo10",
+    "description": "A JavaScript library for building D3.js visualizations with React.",
+    "stargazers_count": 8416,
+    "language": "JavaScript"
+  },
+  {
+    "id": 200,
+    "full_name": "user2/repo2",
+    "description": "A PHP library for building WordPress plugins with modern PHP.",
+    "stargazers_count": 3225,
+    "language": "PHP"
+  }
+]

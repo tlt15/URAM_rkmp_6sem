@@ -1,0 +1,17 @@
+[
+  {
+    "city": "Moscow",
+    "temp": -25,
+    "condition": "Snow"
+  },
+  {
+    "city": "Novosibirsk",
+    "temp": 1,
+    "condition": "Cloudy"
+  },
+  {
+    "city": "Sochi",
+    "temp": -666,
+    "condition": "Sunny"
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {"id": 1, "userId": 1, "title": "Основы Kotlin Coroutines", "body": "Изучение корутин значительно упрощает работу с асинхронными задачами в Android.", "avatarUrl": "https://i.pravatar.cc/150?img=1"},
+  {"id": 2, "userId": 2, "title": "Преимущества WorkManager", "body": "Использование WorkManager гарантирует выполнение фоновых задач даже после перезагрузки.", "avatarUrl": "https://i.pravatar.cc/150?img=2"},
+  {"id": 3, "userId": 3, "title": "Чистая архитектура", "body": "Разделение кода на слои помогает в поддержке и тестировании больших приложений.", "avatarUrl": "https://i.pravatar.cc/150?img=3"},
+  {"id": 4, "userId": 1, "title": "DI в Android", "body": "Hilt или Koin? Выбор зависит от размера проекта и предпочтений команды.", "avatarUrl": "https://i.pravatar.cc/150?img=4"},
+  {"id": 5, "userId": 4, "title": "Jetpack Compose", "body": "Декларативный UI меняет правила игры в создании пользовательских интерфейсов.", "avatarUrl": "https://i.pravatar.cc/150?img=5"},
+  {"id": 6, "userId": 2, "title": "Тестирование ПО", "body": "Юнит-тесты должны быть быстрыми и независимыми от внешних сервисов.", "avatarUrl": "https://i.pravatar.cc/150?img=6"},
+  {"id": 7, "userId": 5, "title": "Оптимизация базы данных", "body": "Индексы в Room могут ускорить запросы к данным в десятки раз.", "avatarUrl": "https://i.pravatar.cc/150?img=7"},
+  {"id": 8, "userId": 3, "title": "Clean Code", "body": "Читаемость кода важнее скорости его написания.", "avatarUrl": "https://i.pravatar.cc/150?img=8"},
+  {"id": 9, "userId": 1, "title": "Безопасность приложений", "body": "Не забывайте шифровать чувствительные данные в SharedPreferences.", "avatarUrl": "https://i.pravatar.cc/150?img=9"},
+  {"id": 10, "userId": 4, "title": "CI/CD процессы", "body": "Автоматизированная сборка релизов экономит много времени.", "avatarUrl": "https://i.pravatar.cc/150?img=10"},
+  {"id": 11, "userId": 2, "title": "Работа с сетью", "body": "Retrofit в сочетании с OkHttp — золотой стандарт для сетевых запросов.", "avatarUrl": "https://i.pravatar.cc/150?img=11"},
+  {"id": 12, "userId": 5, "title": "Многопоточность", "body": "Избегайте блокировки основного потока выполнения UI.", "avatarUrl": "https://i.pravatar.cc/150?img=12"},
+  {"id": 13, "userId": 3, "title": "Навигация в Compose", "body": "Compose Navigation позволяет удобно управлять переходами между экранами.", "avatarUrl": "https://i.pravatar.cc/150?img=13"},
+  {"id": 14, "userId": 1, "title": "Аналитика в приложении", "body": "Сбор метрик помогает лучше понимать поведение пользователей.", "avatarUrl": "https://i.pravatar.cc/150?img=14"},
+  {"id": 15, "userId": 4, "title": "Управление памятью", "body": "Следите за утечками памяти с помощью LeakCanary.", "avatarUrl": "https://i.pravatar.cc/150?img=15"},
+  {"id": 16, "userId": 2, "title": "Градиенты в дизайне", "body": "Правильное использование цветов улучшает визуальное восприятие приложения.", "avatarUrl": "https://i.pravatar.cc/150?img=16"},
+  {"id": 17, "userId": 5, "title": "Flow в Kotlin", "body": "StateFlow отлично подходит для хранения состояния UI-компонентов.", "avatarUrl": "https://i.pravatar.cc/150?img=17"},
+  {"id": 18, "userId": 3, "title": "Модульность проекта", "body": "Разбиение на модули ускоряет время сборки проекта.", "avatarUrl": "https://i.pravatar.cc/150?img=18"},
+  {"id": 19, "userId": 1, "title": "Адаптивный дизайн", "body": "Приложение должно одинаково хорошо работать на телефонах и планшетах.", "avatarUrl": "https://i.pravatar.cc/150?img=19"},
+  {"id": 20, "userId": 4, "title": "Code Review", "body": "Регулярный обзор кода повышает качество всей команды.", "avatarUrl": "https://i.pravatar.cc/150?img=20"}
+]

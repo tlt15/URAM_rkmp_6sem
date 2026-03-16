@@ -1,0 +1,15 @@
+{
+  "today": "2025-10-02",
+  "items": [
+    {
+      "product": "Tea",
+      "qty": 12,
+      "revenue": 1112
+    },
+    {
+      "product": "Milk",
+      "qty": 23,
+      "revenue": 1213
+    }
+  ]
+}
